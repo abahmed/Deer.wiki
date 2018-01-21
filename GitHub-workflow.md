@@ -4,7 +4,7 @@ If you have never used git or GitHub, you may also need to check [Hello World in
 
 Firstly, You need to [Fork](https://help.github.com/articles/fork-a-repo/) Deer repository `abahmed/Deer` then clone it on your local machine using
 
-`git clone --recursive https://github.com/YOUR-USER_NAME/Deer`
+`git clone https://github.com/YOUR-USER_NAME/Deer`
 
 According to GitHub naming we will call : 
 + The repository you have forked **origin** and its link is `https://github.com/YOUR-USER_NAME/Deer`
