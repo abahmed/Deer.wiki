@@ -17,19 +17,19 @@ The previous steps are done once, then these steps that you should follow every 
 
     ```
     git fetch upstream
-    git checkout -b LOCAL_BRANCH_NAME upstream/master
+    git checkout -b LOCAL_BRANCH_NAME upstream/develop
     ```
 
 2. Do your code changes then commit
 
     ```
-    git commit -a -m "Issue #IUSSE_NUMBER: BRIEF_DESCRIPTION."
+    git commit -a -m "Issue #ISSUE_NUMBER: BRIEF_DESCRIPTION."
     ```
 
 3. Push commit you have made to your fork
 
     ```
-    git push -u origin LOCAL_BRANCH_NAME"
+    git push -u origin "LOCAL_BRANCH_NAME"
     ```
 
 4. Create a [Pull Request(PR)](https://help.github.com/articles/using-pull-requests/). To notify the reviewer that will review this PR, you can write r? @USER_NAME
@@ -42,9 +42,9 @@ The previous steps are done once, then these steps that you should follow every 
 
 6. Use step 3 to update the Pull Request. Repeat steps 5-6 until the review is accepted.
 
-7. When you notice that there is a change on **upstream** that affects your patch or files you have worked on, you ned to update and rebase your local branch
+7. When you notice that there is a change on **upstream** that affects your patch or files you have worked on, you need to update and rebase your local branch
 
     ```
     git fetch upstream
-    git rebase upstream/master
+    git rebase upstream/develop
     ```
