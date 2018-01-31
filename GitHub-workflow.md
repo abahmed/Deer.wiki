@@ -32,7 +32,7 @@ The previous steps are done once, then these steps that you should follow every 
     git push -u origin "LOCAL_BRANCH_NAME"
     ```
 
-4. Create a [Pull Request(PR)](https://help.github.com/articles/using-pull-requests/). To notify the reviewer that will review this PR, you can write r? @USER_NAME
+4. Create a [Pull Request(PR)](https://help.github.com/articles/using-pull-requests/) to the branch **develop**. To notify the reviewer that will review this PR, you can write r? @USER_NAME
 
 5. After getting reviewers' feedback - if something needs to be changed, added, removed or fixed and these changes  are minor (means you didn't get **r+**, just fix it in a new commit on the same branch 
     
