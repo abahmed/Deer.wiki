@@ -66,8 +66,8 @@ cd Deer
 npm install
 
 # build Deer
-npm build
+npm run build
 
 # Run Deer
-npm start
+npm run start
 ```
