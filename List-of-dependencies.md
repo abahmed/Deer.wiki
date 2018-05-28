@@ -1,50 +1,44 @@
 ## Development dependencies
 
-If someone is planning on downloading and using Deer, then they probably don't want or need to download and build the external test or documentation framework that you use.
-In this case, it's best to map these additional items in a **devDependencies** object.
+Packages which are used during development or which are used to build Deer's bundle. These packages are necessary **only** while you are developing Deer.
 
 |           Name          |  Version  |    Usage   |
 | ----------------------- | --------- | ---------- |
-| babel-core              | ^6.26.3   |            |
-| babel-jest              | ^22.4.4   |            |
-| babel-loader            | ^7.1.4    |            |
-| babel-preset-env        | ^1.7.0    |            |
-| babel-preset-react      | ^6.24.1   |            |
-| electron-reload         | ^1.2.2    |            |
-| enzyme                  | ^3.3.0    |            |
-| enzyme-adapter-react-16 | ^1.1.1    |            |
-| eslint                  | ^4.19.1   |            |
-| eslint-config-standard  | ^11.0.0   |            |
-| eslint-plugin-import    | ^2.12.0   |            |
-| eslint-plugin-node      | ^6.0.1    |            |
-| eslint-plugin-promise   | ^3.7.0    |            |
-| eslint-plugin-react     | ^7.8.2    |            |
-| eslint-plugin-standard  | ^3.1.0    |            |
-| redux-logger            | ^3.0.6    |            |
-| regenerator-runtime     | ^0.11.1   |            |
-| webpack                 | ^4.8.3    |            |
-| webpack-cli             | ^2.1.3    |            |
+| babel-core              | ^6.26.3   | Needed for other babel's packages |
+| babel-loader            | ^7.1.4    | A Webpack loader responsible for taking in the ES6 code and making it understandable |
+| babel-preset-env        | ^1.7.0    | A Babel plugin responsible for compiling Javascript ES6 code down to ES5 |
+| babel-preset-react      | ^6.24.1   | A Babel plugin responsible for compiling JSX down to Javascript |
+| electron-reload         | ^1.2.2    | Reload contents of when the source files are changed |
+| eslint                  | ^4.19.1   | Linting utility for JavaScript and JSX |
+| eslint-config-standard  | ^11.0.0   | JavaScript Standard Style |
+| eslint-config-standard-react  | ^6.0.0   | JavaScript Standard Style React/JSX support |
+| eslint-plugin-import    | ^2.12.0   | Support linting of ES2015+ (ES6+) import/export syntax |
+| eslint-plugin-node      | ^6.0.1    | ESLint's rules for Node.js |
+| eslint-plugin-promise   | ^3.8.0    | Enforce best practices for JavaScript promises |
+| eslint-plugin-react     | ^7.8.2    | React specific linting rules for ESLint |
+| eslint-plugin-standard  | ^3.1.0    | ESlint Plugin for the Standard Linter |
+| webpack                 | ^4.8.3    | A module bundler for JavaScript files |
+| webpack-cli             | ^2.1.3    | Required by web pack |
 
 ## Production dependencies
 
-Those are dependencies that are essential for your software to work. If someone is planning on downloading and using Deer, they will have to download and build these dependencies.
+Packages which are required at runtime. These packages are essential for Deer to work
+Those are dependencies that are essential for software to work.
 
 |          Name         |    Version    |    Usage   |
 | --------------------- | ------------- | ---------- |
-| electron              | ^2.0.1        |            |
-| electron-is-dev       | ^0.3.0        |            |
-| electron-store        | ^1.3.0        |            |
-| electron-window-state | ^4.1.1        |            |
-| pouchdb-browser       | ^6.4.3        |            |
-| prop-types            | ^15.6.1       |            |
-| react                 | ^16.3.2       |            |
-| react-dom             | ^16.3.2       |            |
-| react-redux           | ^5.0.7        |            |
-| redux                 | ^4.0.0        |            |
-| redux-actions         | ^2.3.2        |            |
-| reselect              | ^3.0.1        |            |
-| winston               | ^2.4.2        |            |
+| electron              | ^2.0.1        | Build cross platform desktop apps |
+| electron-is-dev       | ^0.3.0        | Check if Electron is running in development |
+| electron-store        | ^1.3.0        | Save and load user preferences |
+| electron-window-state | ^4.1.1        | Store and restore window sizes and positions |
+| pouchdb-browser       | ^6.4.3        | A pocket-sized database. |
+| react                 | ^16.3.2       | A JavaScript library for building user interfaces |
+| react-dom             | ^16.3.2       | React package for working with the DOM. |
+| react-redux           | ^5.0.7        | React bindings for Redux |
+| redux                 | ^4.0.0        | A predictable state container for JavaScript apps |
+| redux-actions         | ^2.3.2        | Helpers for both handling and creating actions |
+| winston               | ^2.4.2        | A multi-transport async logging library |
 
 ## References
 
-- [package.json: Specifics of npm's package.json handling](https://docs.npmjs.com/files/package.json)
+[package.json: Specifics of npm's package.json handling](https://docs.npmjs.com/files/package.json)
