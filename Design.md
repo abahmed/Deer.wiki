@@ -1,33 +1,12 @@
-**Deer** 🦌 is a project to develop a modern 🌟, fast 🚀, beautiful note taking 📝 app.
+**Deer** 🦌 aims to be modern 🌟, fast 🚀, beautiful note taking 📝 app.
 
-#### Currently, **Deer** relies on modern frameworks
-* [Node.js](https://nodejs.org/en/) (JavaScript runtime environment)
-* [Electron](https://github.com/electron/electron) (Build cross platform desktop app)
-* [React](https://github.com/facebook/react) (Building UI)
-* [Webpack](https://github.com/webpack/webpack) (Transpile and Bundle)
+**Currently, it uses this Flow to be built and run** 
+[[https://github.com/abahmed/Deer/blob/improve-structure/docs/workflow.png]]
 
-#### Code layout
-```text
-├─ Deer
-	├─ main.js (Electron’s main)
-	├─ package.json (Node.js configuration file)
-	├─ webpack.config.js (Webpack configuration file)
-	├─ __tests__
-		├─ unit tests
-	├─ public/
-		├─ index.html (Application page)
-	├─ app/
-		├─ App.jsx (React main)
-		├─ entry.js (App entry)
-		├─ styles/
-		├─ components/
-			├─ component 1
-			├─ …
-		├─ styles/
-			├─ …css
-		├─ assets/
-			├─ images/
-			├─ … fonts, sounds
-```
-
-There are file(s) or directories 📁 generated from building and install dependancies process like _**node_modules, build, etc**_
+**It relies on modern technologies**
+* [**Node.js**](https://nodejs.org/en/) (JavaScript runtime environment)
+* [**React**](https://github.com/facebook/react) (Building User Interface)
+* [**Redux**](https://redux.js.org) (State Management)
+* [**Babel**](https://babeljs.io) (Transpile JavaScript)
+* [**Webpack**](https://github.com/webpack/webpack) (Bundling files)
+* [**Electron**](https://github.com/electron/electron) (Build cross platform desktop app)
