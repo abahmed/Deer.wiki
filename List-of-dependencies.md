@@ -15,10 +15,10 @@ Packages which are used during development or which are used to build Deer's bun
 | eslint-plugin-import    | ^2.12.0   | Support linting of ES2015+ (ES6+) import/export syntax |
 | eslint-plugin-node      | ^6.0.1    | ESLint's rules for Node.js |
 | eslint-plugin-promise   | ^3.8.0    | Enforce best practices for JavaScript promises |
-| eslint-plugin-react     | ^7.8.2    | React specific linting rules for ESLint |
+| eslint-plugin-react     | ^7.9.1   | React specific linting rules for ESLint |
 | eslint-plugin-standard  | ^3.1.0    | ESlint Plugin for the Standard Linter |
-| webpack                 | ^4.8.3    | A module bundler for JavaScript files |
-| webpack-cli             | ^2.1.3    | Required by web pack |
+| webpack                 | ^4.12.0    | A module bundler for JavaScript files |
+| webpack-cli             | ^3.0.3    | Required by web pack |
 
 ## Production dependencies
 
@@ -27,18 +27,19 @@ Those are dependencies that are essential for software to work.
 
 |          Name         |    Version    |    Usage   |
 | --------------------- | ------------- | ---------- |
-| electron              | ^2.0.1        | Build cross platform desktop apps |
+| electron              | ^2.0.2        | Build cross platform desktop apps |
 | electron-is-dev       | ^0.3.0        | Check if Electron is running in development |
-| electron-store        | ^1.3.0        | Save and load user preferences |
+| electron-store        | ^2.0.0        | Save and load user preferences |
 | electron-window-state | ^4.1.1        | Store and restore window sizes and positions |
 | pouchdb-browser       | ^6.4.3        | A pocket-sized database. |
-| react                 | ^16.3.2       | A JavaScript library for building user interfaces |
-| react-dom             | ^16.3.2       | React package for working with the DOM. |
+| react                 | ^16.4.0       | A JavaScript library for building user interfaces |
+| react-dom             | ^16.4.0       | React package for working with the DOM. |
 | react-redux           | ^5.0.7        | React bindings for Redux |
 | redux                 | ^4.0.0        | A predictable state container for JavaScript apps |
-| redux-actions         | ^2.3.2        | Helpers for both handling and creating actions |
+| redux-actions         | ^2.4.0        | Helpers for both handling and creating actions |
 | winston               | ^2.4.2        | A multi-transport async logging library |
 
 ## References
 
 [package.json: Specifics of npm's package.json handling](https://docs.npmjs.com/files/package.json)
+
