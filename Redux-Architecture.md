@@ -1,5 +1,3 @@
-## Redux
-
 Redux is state management framework that affects Deer’s design, here we go through the architecture and some concepts that will be helpful.
 
 **This figure shows how components of Redux are connected and their interactions**
