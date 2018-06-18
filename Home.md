@@ -4,7 +4,7 @@
 
 #### Getting Started 🎉 
 + [[Building and Installing|Building-and-Installing]]
-
-#### Development 🔥
-+ [[Design|Design]] - Notes about Deer's layout 
 + [[GitHub workflow|GitHub-workflow]] - How development process takes place
++ [[List of dependencies|List of dependencies]] - List of packages which are required for Deer
++ [[Redux architecture|Redux architecture]] - Overview for Redux framework
++ [[Design|Design]] - Notes about Deer's layout
