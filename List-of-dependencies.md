@@ -52,4 +52,5 @@ Those are dependencies that are essential for software to work.
 ## References
 
 [package.json: Specifics of npm's package.json handling](https://docs.npmjs.com/files/package.json)
+
 [Rest and spread properties](https://babeljs.io/docs/en/babel-plugin-transform-object-rest-spread/)
