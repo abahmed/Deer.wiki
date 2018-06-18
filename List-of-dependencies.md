@@ -32,17 +32,22 @@ Those are dependencies that are essential for software to work.
 
 |          Name         |    Version    |    Usage   |
 | --------------------- | ------------- | ---------- |
+| bootstrap             | ^4.1.1        | A front-end framework |
 | electron              | ^2.0.2        | Build cross platform desktop apps |
 | electron-is-dev       | ^0.3.0        | Check if Electron is running in development |
+| electron-log          | ^2.2.15       | A multi-transport async logging library |
 | electron-store        | ^2.0.0        | Save and load user preferences |
 | electron-window-state | ^4.1.1        | Store and restore window sizes and positions |
 | pouchdb-browser       | ^6.4.3        | A pocket-sized database. |
+| prop-types            | ^15.6.1       | A Runtime type checking for React props |
 | react                 | ^16.4.0       | A JavaScript library for building user interfaces |
 | react-dom             | ^16.4.0       | React package for working with the DOM. |
 | react-redux           | ^5.0.7        | React bindings for Redux |
+| react-router-dom      | ^4.3.1        | A DOM bindings for React Router  |
+| reactstrap            | ^6.1.0        | A Stateless React Components for Bootstrap 4 |
 | redux                 | ^4.0.0        | A predictable state container for JavaScript apps |
 | redux-actions         | ^2.4.0        | Helpers for both handling and creating actions |
-| winston               | ^2.4.2        | A multi-transport async logging library |
+| redux-thunk           | ^2.3.0        | A Redux middleware allows writing asynchronous actions |
 
 ## References
 
