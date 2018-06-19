@@ -2,7 +2,7 @@ Redux is state management framework that affects Deer’s design, here we go thr
 
 **This figure shows how components of Redux are connected and their interactions**
 
-[[https://github.com/abahmed/Deer/blob/improve-structure/docs/redux.png]]
+[[https://github.com/abahmed/Deer/blob/develop/docs/redux.png]]
 
 ### The store
 
