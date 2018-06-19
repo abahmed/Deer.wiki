@@ -11,3 +11,7 @@ There are two process types available in Electron **main process** and **render 
 If you want to perform GUI operations in a web page, the renderer process of the web page must communicate with the main process to request that the main process perform those operations.
 
 **Electron** uses interprocess communication (IPC) to communicate between renderers and the main process in both directions. IPC is asynchronous by default but also has synchronous APIs.
+
+### References
+
+1. https://electronjs.org/docs/tutorial/application-architecture
