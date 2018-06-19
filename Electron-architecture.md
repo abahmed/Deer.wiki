@@ -1,6 +1,6 @@
 **Electron** builds cross-platform desktop applications with HTML, CSS, and JavaScript. Electron accomplishes this by combining Chromium(render library) and Node.js into a single runtime and apps can be packaged for Mac, Windows, and Linux.
 
-This figure shows how components of Electron are connected and their interactions
+**This figure shows how components of Electron are connected and their interactions**
 
 [[https://github.com/abahmed/Deer/blob/develop/docs/electron.png]]
 
